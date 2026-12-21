@@ -1,0 +1,394 @@
+{
+  "restaurant": {
+    "name": "400 Grados",
+    "logo": "400°",
+    "tagline": "Una napolitana no tan ortodoxa",
+    "location": "San Francisco de Heredia, Costa Rica",
+    "whatsapp": "+50684009400",
+    "whatsappLabel": "(506) 8400 9400",
+    "instagram": "400_grados_",
+    "email": "400gradospizzeria@gmail.com",
+    "taxNote": "Precios con IVA e impuesto de servicio incluidos. El 10 % de servicio aplica exclusivamente para el consumo en el restaurante (Ley N.° 9116). Los pedidos para llevar o a domicilio no incluyen este cargo, solo el 13 % de IVA.",
+    "tags": {
+      "VE": "Vegetariano",
+      "VG": "Vegano",
+      "LP": "Ligeramente picante",
+      "GF": "Opción sin gluten"
+    }
+  },
+  "menus": [
+    {
+      "id": "comida",
+      "title": "Comida",
+      "subtitle": "Pizza neonapolitana",
+      "image": "img/pizza.webp",
+      "intro": "¿Y por qué 400 grados? Nuestro nombre nace de la temperatura a la que se cocina la pizza en nuestro horno: el calor justo para lograr una masa perfecta. Utilizamos masa de larga fermentación, estilo neonapolitano: capturamos la esencia de lo napolitano, con la técnica de cornicione aireado y aleopardado, centro delgado y cocción rápida a alta temperatura, pero rompemos las reglas puristas en cuanto a nuestras combinaciones de sabor… en efecto, ¡una napolitana no tan ortodoxa!",
+      "sections": [
+        {
+          "id": "entradas",
+          "title": "Entradas",
+          "items": [
+            { "name": "Trío de bruschetta", "tags": ["VE"], "desc": "Ajo, tomate cherry, albahaca y crema de balsámico / Stracciatella con miel picante y nueces / Champiñones, crimini y portobello salteados al vino blanco y parmigiano reggiano.", "prices": [{ "base": 5500, "total": 6765 }] },
+            { "name": "Crema o sopa del día", "tags": ["VE"], "desc": "Preguntá por nuestra crema o sopa del día, preparada con ingredientes frescos y de temporada. Servida caliente y acompañada de pan calientito.", "prices": [{ "base": 4500, "total": 5535 }] },
+            { "name": "Trío de pestos con focaccia", "tags": ["VE"], "desc": "Focaccia de ajo y romero con trío de dips: pesto genovés, pesto de tomates deshidratados con ricotta y pesto de berenjena.", "prices": [{ "base": 6500, "total": 7995 }] },
+            { "name": "Focaccia caprese", "tags": ["VE"], "desc": "Focaccia con mozzarella fresca de búfala y tomates cherry que van al horno; al salir, un toque de aceite de oliva extra virgen aromatizado al ajo, sal gruesa, albahaca fresca y crema de balsámico.", "prices": [{ "base": 7000, "total": 8610 }] },
+            { "name": "Focaccia de ajo y romero", "tags": ["VE"], "desc": "Focaccia de ajo y romero, recién horneada y dorada, acompañada de dip caliente de tomate, al que le agregamos unos toques de queso mozzarella y parmigiano reggiano.", "prices": [{ "base": 6000, "total": 7380 }] },
+            { "name": "Tabla de fiambres y quesos", "note": "2 personas", "desc": "Prosciutto, salami Milano, mozzarella ciliegine, parmigiano reggiano, grissini, nueces, uvas verdes, fresas, aceitunas negras, tomates deshidratados en aceite, stracciatella y miel.", "prices": [{ "base": 14000, "total": 17220 }] }
+          ]
+        },
+        {
+          "id": "verdes",
+          "title": "Verdes",
+          "items": [
+            { "name": "Ensalada agrodolce", "tags": ["VE"], "desc": "Mezcla de espinaca, arúgula, albahaca, fresas frescas, almendras caramelizadas, queso gorgonzola y balsámico de frambuesa.", "prices": [{ "base": 6000, "total": 7380 }] },
+            { "name": "Ensalada caprese", "tags": ["VE"], "desc": "Tomate, mozzarella fresca de búfala, albahaca, sal, pimienta, AOVE y crema de balsámico.", "prices": [{ "base": 6000, "total": 7380 }] }
+          ]
+        },
+        {
+          "id": "pizzas",
+          "title": "Pizzas",
+          "items": [
+            { "name": "Margherita", "tags": ["VE"], "desc": "Salsa de tomates italianos, mozzarella fresca de búfala, parmigiano reggiano molido y albahaca, todo directo al horno, y un AOVE aromatizado al ajo.", "prices": [{ "base": 8000, "total": 9840 }] },
+            { "name": "Marinara · clásica o “e alici”", "tags": ["VG"], "desc": "Pizza sin queso. Salsa de tomates italianos, hierbas italianas, sal gruesa, ajo en trocitos y AOVE aromatizado al ajo. Podés convertirla en “e alici” agregándole anchoas.", "prices": [{ "label": "Clásica", "base": 6500, "total": 7995 }, { "label": "E alici", "base": 8500, "total": 10445 }] },
+            { "name": "Clásica de un ingrediente", "desc": "Salsa de tomates italianos y queso mozzarella, con tu elección entre solo queso, jamón, salami o pepperoni. Podés agregarle champiñones frescos.", "prices": [{ "base": 7500, "total": 9225 }, { "label": "+ Champiñones", "base": 8500, "total": 10455 }] },
+            { "name": "Hawaiiana", "desc": "Sí, creemos en la pizza con piña (recordá que no somos tan ortodoxas). Salsa de tomates italianos, queso mozzarella, jamón y piña caramelizada.", "prices": [{ "base": 8000, "total": 9840 }] },
+            { "name": "Brasileña", "desc": "Salsa de tomates italianos, queso mozzarella, jamón y salchicha italiana, con tomates cherry horneados, pimienta de limón y un toque de limón fresco que aporta frescura y un twist ácido.", "prices": [{ "base": 9000, "total": 11070 }] },
+            { "name": "Solo carnes · clásica o suprema", "desc": "Salsa de tomates italianos, queso mozzarella, jamón, salami, pepperoni y salchicha italiana. Convertila en suprema agregándole cebolla morada y chile dulce.", "prices": [{ "label": "Clásica", "base": 9000, "total": 11070 }, { "label": "Suprema", "base": 9500, "total": 11685 }] },
+            { "name": "Prosciutto y arúgula", "desc": "Salsa de tomates italianos, queso mozzarella, prosciutto, arúgula, lonjas de queso parmigiano reggiano y AOVE aromatizado al ajo.", "prices": [{ "base": 10500, "total": 12915 }] }
+          ]
+        },
+        {
+          "id": "pizzas-de-autor",
+          "title": "Pizzas de autor",
+          "items": [
+            { "name": "La 400", "desc": "La jefa de la casa. Salsa de tomates italianos, queso mozzarella, jamón, tomates cherry horneados, champiñones frescos y crema de ricotta y ajos rostizados.", "prices": [{ "base": 9500, "total": 11685 }] },
+            { "name": "Diávola", "tags": ["LP"], "desc": "Salsa de tomates italianos, queso mozzarella y salami Milano, con albahaca fresca y un toque de miel picante. Una combinación intensa y llena de carácter.", "prices": [{ "base": 9500, "total": 11685 }] },
+            { "name": "Gamberetti al limone", "tags": ["LP"], "desc": "Salsa de tomates italianos, queso mozzarella, camarones salteados con una mezcla de especias naturales, salsa “al limone” y albahaca fresca.", "prices": [{ "base": 10500, "total": 12915 }] },
+            { "name": "Champiñones ricotta", "tags": ["VE"], "desc": "Salsa de tomates italianos, queso mozzarella, champiñones frescos con crema de ricotta y ajos rostizados.", "prices": [{ "base": 8000, "total": 9840 }] },
+            { "name": "Tomate, albahaca y burrata", "tags": ["VE"], "desc": "Salsa de tomates italianos, queso mozzarella, tomates cherry horneados, AOVE aromatizado al ajo, sal gruesa, albahaca fresca, burrata de búfala y pesto genovés.", "prices": [{ "base": 11000, "total": 13530 }] },
+            { "name": "Rústica di campo", "desc": "Salsa de tomates italianos, queso mozzarella, salchicha italiana, aceitunas negras, cebolla morada, un toque de romero y AOVE aromatizado al ajo.", "prices": [{ "base": 7500, "total": 9225 }] },
+            { "name": "Calabra brava", "tags": ["LP"], "desc": "Salsa de tomates italianos, queso mozzarella, ’nduja calabresa, cebolla morada, chile dulce y un toque de salsa limone. Terminada con hierbas italianas.", "prices": [{ "base": 9500, "total": 11685 }] }
+          ]
+        },
+        {
+          "id": "biancas",
+          "title": "Pizzas de autor biancas",
+          "lead": "Pizzas sin salsa de tomate.",
+          "items": [
+            { "name": "Gorgo, salsiccia e fichi", "desc": "Queso mozzarella, higos deshidratados, salchicha italiana y queso gorgonzola, con nueces, arúgula y un toque de miel picante que equilibra la combinación.", "prices": [{ "base": 11000, "total": 13530 }] },
+            { "name": "Bianca 4 quesos", "tags": ["VE"], "desc": "Queso mozzarella, parmigiano reggiano y gorgonzola, finalizada con crema de ricotta y ajos rostizados.", "prices": [{ "base": 8000, "total": 9840 }] },
+            { "name": "Bianca notte selvaggia", "tags": ["VE"], "desc": "Queso mozzarella, mezcla de champiñones crimini y portobello salteados al vino blanco, ajo en trocitos, burrata de trufa y AOVE aromatizado al ajo.", "prices": [{ "base": 11500, "total": 14145 }] },
+            { "name": "Bianca mozzarella e funghi", "tags": ["VE"], "desc": "Queso mozzarella, champiñones frescos, un toque de AOVE aromatizado al ajo, sal gruesa, hierbas italianas y pimienta negra.", "prices": [{ "base": 7500, "total": 9225 }] },
+            { "name": "Bianca pestos y quesos", "tags": ["VE"], "desc": "Base de pesto genovés, queso mozzarella y parmigiano reggiano molido, con delicados drops de pesto de tomates deshidratados y ricotta.", "prices": [{ "base": 8500, "total": 10455 }] }
+          ]
+        },
+        {
+          "id": "dipea",
+          "title": "Dipeá",
+          "lead": "Para acompañar tu pizza.",
+          "items": [
+            { "name": "Dip para tu pizza", "tags": ["VE"], "desc": "Dip de tomate y quesos · AOVE con crema balsámica · Dip de albahaca.", "prices": [{ "base": 1500, "total": 1845 }] }
+          ]
+        },
+        {
+          "id": "pastas",
+          "title": "Pastas",
+          "lead": "Pasta fresca hecha a mano por nosotras.",
+          "items": [
+            { "name": "Lasagna de la Emilia ribelle", "desc": "Ragú de carne cocinado a fuego lento con vegetales, hierbas y vino tinto, bechamel y mozzarella gratinada con toques de parmigiano reggiano, entre capas de pasta fresca.", "prices": [{ "base": 9500, "total": 11685 }] },
+            { "name": "Ravioli de ricotta y espinaca al burro e salvia", "tags": ["VE"], "desc": "Ravioli de pasta fresca rellenos de ricotta y espinaca, con mantequilla de salvia, piñones, ralladura de limón y queso parmigiano reggiano en lonjas.", "prices": [{ "base": 7500, "total": 9225 }] },
+            { "name": "Ravioli de carne", "desc": "Ravioli de pasta fresca rellenos de carne, con salsa de tomate de la casa y albahaca, finalizado con queso parmigiano reggiano rallado.", "prices": [{ "base": 8500, "total": 10455 }] },
+            { "name": "Tagliatelle gamberetti al limone", "tags": ["LP", "GF"], "desc": "Tagliatelle de pasta fresca con salsa cremosa “al limone”, camarones salteados con especias naturales, albahaca fresca y queso parmigiano reggiano rallado.", "prices": [{ "base": 11000, "total": 13530 }] },
+            { "name": "Tagliatelle bechamel con jamón y champiñones", "tags": ["GF"], "desc": "Tagliatelle de pasta fresca con bechamel, jamón, champiñones frescos salteados en mantequilla de ajo y especias, y queso mozzarella gratinado.", "prices": [{ "base": 8500, "total": 10455 }] },
+            { "name": "Rigatoni a la vodka con pancetta crocante", "tags": ["GF"], "desc": "Rigatoni seco con salsa aurora a la vodka, cebolla caramelizada, pancetta crocante y queso mozzarella gratinado.", "prices": [{ "base": 9500, "total": 11685 }] },
+            { "name": "Rigatoni con vegetales asados", "tags": ["VE", "GF"], "desc": "Rigatoni seco con salsa de tomate, zucchini, cebolla, chile dulce y tomates cherry asados, pesto de berenjena y un toque de parmigiano reggiano rallado.", "prices": [{ "base": 7500, "total": 9225 }] }
+          ],
+          "extras": {
+            "title": "Opción sin gluten",
+            "rows": [{ "name": "Adicional de pasta corta libre de gluten", "base": 1650, "total": 2030 }]
+          }
+        },
+        {
+          "id": "extras",
+          "title": "Extras",
+          "lead": "Para tu platillo.",
+          "extras": {
+            "rows": [
+              { "name": "Cebolla, chile dulce, albahaca, tomate cherry o piña", "base": 500, "total": 615 },
+              { "name": "Crema de balsámico", "base": 813, "total": 1000 },
+              { "name": "Champiñones o arúgula", "base": 1000, "total": 1230 },
+              { "name": "Parmigiano reggiano, crema de ricotta o salsa limone", "base": 1300, "total": 1600 },
+              { "name": "Miel picante o aceitunas", "base": 1545, "total": 1900 },
+              { "name": "Mozzarella, jamón, pepperoni, salami o salsiccia italiana", "base": 1789, "total": 2200 },
+              { "name": "Anchoas", "base": 2000, "total": 2460 },
+              { "name": "Pestos, ’nduja, mozzarella fresca o higos", "base": 2358, "total": 2900 },
+              { "name": "Gorgonzola", "base": 2765, "total": 3400 },
+              { "name": "Camarones, prosciutto o burrata", "base": 3496, "total": 4300 },
+              { "name": "Burrata de trufa", "base": 4390, "total": 5400 }
+            ]
+          }
+        },
+        {
+          "id": "dolci",
+          "title": "I dolci",
+          "items": [
+            { "name": "Focaccia s’mores", "desc": "Masa de pizza con cuadrícula de crema de avellanas, galleta molida y granitos de sal gruesa, besitos de chocolate y marshmallows asados.", "prices": [{ "base": 6000, "total": 7380 }] },
+            { "name": "Galleta 3 chocolates con helado de vainilla", "desc": "Galleta tibia con chocolate semiamargo, chocolate blanco y chocolate de leche, con una bola de helado de vainilla y granitos de sal gruesa.", "prices": [{ "base": 4000, "total": 4920 }] },
+            { "name": "Focaccia de crema de avellanas y fresas", "desc": "Masa de pizza bañada con crema de avellanas, fresas en rodajas y crema batida ligera.", "prices": [{ "base": 6000, "total": 7380 }] },
+            { "name": "Rollo de canela", "desc": "Rollos a base de canela y azúcar, bañados con frosting de queso crema y mantequilla. Servidos calientitos.", "prices": [{ "base": 4000, "total": 4920 }] }
+          ],
+          "extras": {
+            "title": "Extras para postres",
+            "rows": [
+              { "name": "Helado de vainilla", "base": 1789, "total": 2200 },
+              { "name": "Fresas", "base": 1000, "total": 1230 },
+              { "name": "Crema de avellanas", "base": 1300, "total": 1600 },
+              { "name": "Crema batida", "base": 1000, "total": 1230 }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "snacks",
+      "title": "Snacks",
+      "subtitle": "Snacks de barra",
+      "image": "img/snack.webp",
+      "sections": [
+        {
+          "id": "snacks-de-barra",
+          "title": "Snacks de barra",
+          "items": [
+            { "name": "Semillas mixtas y frutos secos", "tags": ["VG"], "desc": "Mezcla de almendras, nueces, semillas de marañón y calabaza, pecanas y arándanos deshidratados.", "prices": [{ "base": 2000, "total": 2460 }] },
+            { "name": "Trío de bruschettas", "tags": ["VE"], "desc": "Ajo, tomate cherry, albahaca y crema de balsámico / Stracciatella con miel picante y nueces / Champiñones, crimini y portobello salteados al vino blanco y parmigiano reggiano.", "prices": [{ "base": 5500, "total": 6765 }] },
+            { "name": "Pincho caprese", "tags": ["VE"], "desc": "Pincho con tomate cherry, ciliegine de búfala, albahaca fresca, AOVE, un toque de sal gruesa y crema de balsámico.", "prices": [{ "base": 3500, "total": 4305 }] },
+            { "name": "Grissini con pesto", "tags": ["VE"], "desc": "A escoger entre pesto genovés, pesto de tomates deshidratados con ricotta o pesto de berenjena.", "prices": [{ "base": 3000, "total": 3690 }] },
+            { "name": "Trío de pestos con focaccia", "tags": ["VE"], "desc": "Focaccia de ajo y romero con trío de dips: pesto genovés, pesto de tomates deshidratados con ricotta y pesto de berenjena.", "prices": [{ "base": 6500, "total": 7995 }] },
+            { "name": "Dueto de mozzarella y prosciutto", "desc": "Rollitos de prosciutto rellenos de mozzarella fresca de búfala, sobre cama de arúgula, AOVE y crema de balsámico.", "prices": [{ "base": 3000, "total": 3690 }] },
+            { "name": "Uvas & almendras", "tags": ["VG"], "desc": "Uvas verdes frescas y almendras caramelizadas.", "prices": [{ "base": 2000, "total": 2460 }] },
+            { "name": "Mezcla de hojuelas", "tags": ["VG"], "desc": "Mezcla de hojuelas de piña, mango y coco deshidratadas.", "prices": [{ "base": 3000, "total": 3690 }] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "title": "Café",
+      "subtitle": "Cafés y otros",
+      "image": "img/cafe.webp",
+      "intro": "Propuestas de café by Pulso Specialty Coffee.",
+      "sections": [
+        {
+          "id": "base-de-cafe",
+          "title": "Bebidas a base de café",
+          "items": [
+            { "name": "Espresso", "desc": "Café corto y concentrado extraído a presión.", "prices": [{ "label": "Sencillo", "base": 1300, "total": 1600 }, { "label": "Doble", "base": 1545, "total": 1900 }] },
+            { "name": "Cortado", "desc": "Espresso con únicamente 2 oz de leche espumada. Sabor intenso y equilibrado.", "prices": [{ "label": "Sencillo", "base": 1301, "total": 1600 }, { "label": "Doble", "base": 1707, "total": 2100 }] },
+            { "name": "Americano", "desc": "Espresso diluido con agua caliente, de sabor suave y equilibrado.", "prices": [{ "label": "Sencillo", "base": 1382, "total": 1700 }, { "label": "Doble", "base": 1545, "total": 1900 }] },
+            { "name": "Cappuccino", "desc": "Espresso con leche espumada, bebida balanceada con mayor percepción del café.", "prices": [{ "label": "Sencillo", "base": 1789, "total": 2200 }, { "label": "Doble", "base": 2358, "total": 2900 }] },
+            { "name": "Flat white", "desc": "Dos espressos cortos con leche ligeramente espumada, bajo en cafeína pero intenso en sabor.", "prices": [{ "base": 1870, "total": 2300 }] },
+            { "name": "Latte", "desc": "Espresso con una cantidad mayor de leche espumada, bebida ligera con menor percepción de café.", "prices": [{ "label": "Caliente", "base": 2358, "total": 2900 }, { "label": "Iced latte", "base": 2195, "total": 2700 }] },
+            { "name": "Affogato", "desc": "Una bola de helado de vainilla bañada con espresso caliente.", "prices": [{ "base": 2683, "total": 3300 }] },
+            { "name": "Dirty chai", "desc": "Espresso con chai y leche espumada.", "prices": [{ "label": "Caliente", "base": 2521, "total": 3100 }, { "label": "Iced dirty chai", "base": 2275, "total": 2800 }] },
+            { "name": "Mocaccino", "desc": "Espresso mezclado con chocolate y leche espumada.", "prices": [{ "label": "Caliente", "base": 2683, "total": 3300 }, { "label": "Iced moca", "base": 2358, "total": 2900 }] },
+            { "name": "Filtrados", "desc": "Extracción lenta que resalta notas sutiles del café. Resultado: café negro. Preguntá por los tipos de café disponibles.", "prices": [{ "label": "1 taza", "base": 1625, "total": 2000 }, { "label": "2 tazas", "base": 2275, "total": 2800 }, { "label": "3 tazas", "base": 3250, "total": 4000 }] }
+          ]
+        },
+        {
+          "id": "otras-calientes",
+          "title": "Otras bebidas calientes",
+          "items": [
+            { "name": "Chai latte", "desc": "Té negro con especias mezclado con leche. Pedilo caliente, frío en las rocas o frozen.", "prices": [{ "base": 2846, "total": 3500 }] },
+            { "name": "Matcha", "note": "Caliente, frío en las rocas o frozen", "desc": "Té verde japonés en polvo disuelto. Podés hacerlo en agua, en leche, con miel o saborizado.", "prices": [{ "label": "En agua", "base": 2185, "total": 2690 }, { "label": "En leche", "base": 3000, "total": 3690 }] },
+            { "name": "Chocolate", "note": "Caliente o frío", "desc": "Chocolate oscuro derretido con leche espumada, un toque de vainilla y canela Ceilán.", "prices": [{ "base": 2521, "total": 3100 }] },
+            { "name": "Agua dulce", "desc": "Agua caliente típicamente endulzada con tapa de dulce.", "prices": [{ "base": 1300, "total": 1600 }] },
+            { "name": "Té Twinings", "desc": "Manzanilla / Té negro, opcional limón o leche / Té negro 4 frutas / Limón y jengibre / Fresa y mango.", "prices": [{ "base": 1545, "total": 1900 }] }
+          ],
+          "extras": {
+            "title": "Extras",
+            "rows": [
+              { "name": "Leche regular", "base": 813, "total": 1000 },
+              { "name": "Leche descremada", "base": 813, "total": 1000 },
+              { "name": "Leche de almendras", "base": 1500, "total": 1845 },
+              { "name": "Jarabes", "base": 813, "total": 1000 },
+              { "name": "Crema batida", "base": 1000, "total": 1230 },
+              { "name": "Extra de miel", "base": 1000, "total": 1230 },
+              { "name": "Extra de limón", "base": 500, "total": 615 }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bebidas",
+      "title": "Bebidas",
+      "subtitle": "Bebidas no tan ortodoxas",
+      "image": "img/gallo.webp",
+      "intro": "¿Cocktail o cola e’ gallo?",
+      "sections": [
+        {
+          "id": "spritz",
+          "title": "Selección de spritz",
+          "items": [
+            { "name": "Aperol spritz", "desc": "Clásico spritz a base de Aperol, prosecco y soda, acompañado de una rodaja de naranja.", "prices": [{ "base": 4000, "total": 4920 }] },
+            { "name": "Campari spritz", "desc": "Spritz a base de Campari, prosecco y soda, acompañado de una rodaja de naranja.", "prices": [{ "base": 4000, "total": 4920 }] },
+            { "name": "Hugo spritz", "desc": "Spritz a base de St. Germain, prosecco, soda, hierbabuena y una rodaja de limón.", "prices": [{ "base": 4000, "total": 4920 }] },
+            { "name": "Limoncello spritz", "desc": "Spritz a base de limoncello, prosecco y soda, acompañado de una rodaja de limón.", "prices": [{ "base": 4000, "total": 4920 }] }
+          ]
+        },
+        {
+          "id": "gin-tonics",
+          "title": "Gin & tonics de autor",
+          "items": [
+            { "name": "Bosque aterciopelado", "desc": "Ginebra rosa, agua tónica, espuma de frutos rojos y hojitas de hierbabuena.", "prices": [{ "base": 4700, "total": 5780 }] },
+            { "name": "Mediterráneo ahumado", "desc": "Ginebra original, jarabe de naranja y romero, agua tónica, naranja confitada y romero ligeramente quemado.", "prices": [{ "base": 4700, "total": 5780 }] },
+            { "name": "Paloma-tonic", "desc": "Ginebra rosa, jugo de toronja y limón, pimienta rosa, sal de pimienta rosa, agua tónica y cáscara de limón.", "prices": [{ "base": 4700, "total": 5780 }] },
+            { "name": "Jengibre floral", "desc": "Ginebra original, miel infusionada de lavanda, cerveza de jengibre, agua tónica y hojitas de lavanda.", "prices": [{ "base": 4700, "total": 5780 }] },
+            { "name": "Fuego de Jamaica", "desc": "Ginebra rosa, shrub de hibiscus y canela Ceilán, agua tónica, canela Ceilán ligeramente quemada y unas florcitas de hibiscus.", "prices": [{ "base": 4700, "total": 5780 }] },
+            { "name": "La manzana botánica", "desc": "Ginebra original, St. Germain, jarabe de manzana verde y cardamomo, agua tónica y vaina de cardamomo. Aromatizado con mist de cardamomo.", "prices": [{ "base": 4700, "total": 5780 }] }
+          ]
+        },
+        {
+          "id": "sangrias",
+          "title": "Nuestras sangrías",
+          "items": [
+            { "name": "Sangría tinta", "desc": "A base de vino tinto, cítricos y nuestros secretos, servida con manzana, naranja y un toque de canela.", "prices": [{ "base": 5000, "total": 6150 }] },
+            { "name": "Sangría blanca", "desc": "A base de vino blanco, cítricos y nuestros secretos, servida con manzana, uvas verdes y un toque de canela.", "prices": [{ "base": 5000, "total": 6150 }] }
+          ]
+        },
+        {
+          "id": "digestivos",
+          "title": "Digestivos",
+          "items": [
+            { "name": "Limoncello", "desc": "Licor dulce de limones italianos.", "prices": [{ "base": 3000, "total": 3690 }] },
+            { "name": "Sambuca", "desc": "Licor dulce con un intenso aroma y sabor a anís estrella.", "prices": [{ "base": 3000, "total": 3690 }] },
+            { "name": "Frangelico", "desc": "Licor de avellanas de la localidad de Canale, Piamonte.", "prices": [{ "base": 3000, "total": 3690 }] }
+          ]
+        },
+        {
+          "id": "cervezas",
+          "title": "Cervezas y otros",
+          "items": [
+            { "name": "Bavaria Masters", "desc": "Lager premium internacional. 4.5 % ABV.", "prices": [{ "base": 2240, "total": 3000 }] },
+            { "name": "Peroni Nastro Azzurro", "desc": "Lager premium italiana. 5.1 % ABV.", "prices": [{ "base": 2240, "total": 3000 }] },
+            { "name": "Peroni senza glutine", "desc": "Lager premium italiana libre de gluten. 5.1 % ABV.", "prices": [{ "base": 3250, "total": 4000 }] },
+            { "name": "Stella Artois", "desc": "Lager premium belga. 5 % ABV.", "prices": [{ "base": 2240, "total": 3000 }] },
+            { "name": "Lindemans Framboise", "desc": "Lambic belga de frambuesa. 2.5 % ABV.", "prices": [{ "base": 3600, "total": 4500 }] },
+            { "name": "Menabrea Zero Zero", "desc": "Lager premium italiana sin alcohol. 0 % ABV.", "prices": [{ "base": 2240, "total": 3000 }] },
+            { "name": "Corona", "desc": "Lager mexicana. 4.5 % ABV.", "prices": [{ "base": 2240, "total": 3000 }] },
+            { "name": "Heineken", "desc": "Lager premium neerlandesa. 5 % ABV.", "prices": [{ "base": 2240, "total": 3000 }] },
+            { "name": "Adán y Eva", "desc": "Hard seltzer nacional. 4 % ABV.", "prices": [{ "base": 2240, "total": 3000 }] }
+          ],
+          "extras": {
+            "rows": [{ "name": "Vaso michelado", "base": 813, "total": 1000 }]
+          }
+        },
+        {
+          "id": "mocktails",
+          "title": "Mocktails (sin alcohol)",
+          "items": [
+            { "name": "Rojo helado", "desc": "Frozen a base de frutos rojos, limón y naranja, soda y servido con rodaja de limón.", "prices": [{ "base": 3496, "total": 4300 }] },
+            { "name": "Pica-verde", "desc": "Té verde, miel de abeja, cerveza de jengibre, jugo de limón y agua tónica. Servido con rodaja de limón deshidratado.", "prices": [{ "base": 3496, "total": 4300 }] },
+            { "name": "Spritz cítrico romero", "desc": "Jarabe de naranja y romero, jugo de toronja rosada y soda. Servido con ramita de romero quemada.", "prices": [{ "base": 3496, "total": 4300 }] }
+          ]
+        },
+        {
+          "id": "vinos",
+          "title": "Vinos",
+          "lead": "Hey, wine not? Por copa o por botella.",
+          "groups": [
+            {
+              "title": "Espumantes",
+              "items": [
+                { "name": "Canti Prosecco Extra Dry", "desc": "Glera · Véneto DOC, Italia. Cuerpo: ligero.", "prices": [{ "label": "Copa", "base": 3496, "total": 4300 }, { "label": "Botella", "base": 13984, "total": 17200 }] },
+                { "name": "Gemma di Luna Prosecco DOC", "desc": "Glera · Véneto DOC, Italia. Cuerpo: medio.", "prices": [{ "label": "Copa", "base": 3496, "total": 4300 }, { "label": "Botella", "base": 13984, "total": 17200 }] }
+              ]
+            },
+            {
+              "title": "Rosados",
+              "items": [
+                { "name": "Críos de Susana Balbo Rosé", "desc": "Malbec · Mendoza, Argentina. Cuerpo: medio a robusto.", "prices": [{ "label": "Copa", "base": 3496, "total": 4300 }, { "label": "Botella", "base": 13984, "total": 17200 }] }
+              ]
+            },
+            {
+              "title": "Dulces",
+              "items": [
+                { "name": "Cavicchioli Lambrusco Rosso Dolce IGT", "desc": "Lambrusco · Emilia-Romaña IGT, Italia. Cuerpo: ligero.", "prices": [{ "label": "Copa", "base": 3496, "total": 4300 }, { "label": "Botella", "base": 13984, "total": 17200 }] }
+              ]
+            },
+            {
+              "title": "Blancos",
+              "items": [
+                { "name": "Gemma di Luna Pinot Grigio DOC", "desc": "Pinot grigio · Véneto DOC, Italia. Cuerpo: medio.", "prices": [{ "label": "Copa", "base": 3496, "total": 4300 }, { "label": "Botella", "base": 13984, "total": 17200 }] },
+                { "name": "Críos de Susana Balbo Chardonnay", "desc": "Chardonnay · Mendoza, Argentina. Cuerpo: medio a robusto.", "prices": [{ "label": "Copa", "base": 3496, "total": 4300 }, { "label": "Botella", "base": 13984, "total": 17200 }] },
+                { "name": "Donnafugata Anthìlia", "note": "Selección especial", "desc": "Catarratto (Lucido) · Sicilia DOC, Italia. Cuerpo: medio.", "prices": [{ "label": "Copa", "base": 4065, "total": 5000 }, { "label": "Botella", "base": 16260, "total": 20000 }] }
+              ]
+            },
+            {
+              "title": "Tintos",
+              "items": [
+                { "name": "Banfi Col di Sasso", "desc": "Cabernet sauvignon y sangiovese · Toscana IGT, Italia. Cuerpo: medio.", "prices": [{ "label": "Copa", "base": 4065, "total": 5000 }, { "label": "Botella", "base": 16260, "total": 20000 }] },
+                { "name": "Críos de Susana Balbo Malbec", "desc": "Malbec · Mendoza, Argentina. Cuerpo: medio a robusto.", "prices": [{ "label": "Copa", "base": 3496, "total": 4300 }, { "label": "Botella", "base": 13984, "total": 17200 }] },
+                { "name": "Doppio Passo Rosso Primitivo IGT", "desc": "Primitivo · Puglia IGT, Italia. Cuerpo: medio.", "prices": [{ "label": "Copa", "base": 3496, "total": 4300 }, { "label": "Botella", "base": 13984, "total": 17200 }] },
+                { "name": "Vigneti del Sole Montepulciano d’Abruzzo DOC", "desc": "Montepulciano · Abruzzo DOC, Italia. Cuerpo: medio a robusto.", "prices": [{ "label": "Copa", "base": 4065, "total": 5000 }, { "label": "Botella", "base": 16260, "total": 20000 }] },
+                { "name": "Clos de los Siete", "note": "Selección especial", "desc": "Blend de tintos · Mendoza, Argentina. Cuerpo: robusto.", "prices": [{ "label": "Copa", "base": 4878, "total": 6000 }, { "label": "Botella", "base": 19512, "total": 24000 }] },
+                { "name": "Izadi Crianza DOCa Rioja", "note": "Selección especial", "desc": "Tempranillo · Rioja DOCa, España. Cuerpo: robusto.", "prices": [{ "label": "Copa", "base": 4878, "total": 6000 }, { "label": "Botella", "base": 19512, "total": 24000 }] }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sin-alcohol",
+          "title": "Sin alcohol",
+          "groups": [
+            {
+              "title": "Agua, gaseosas y bebidas naturales",
+              "list": [
+                { "name": "Acqua Panna (sin gas) 750 ml", "base": 3496, "total": 4300 },
+                { "name": "Agua Lurisia con gas 750 ml", "base": 4000, "total": 4920 },
+                { "name": "Coca-Cola", "base": 2195, "total": 2700 },
+                { "name": "Coca-Cola cero", "base": 2195, "total": 2700 },
+                { "name": "Ginger ale", "base": 2195, "total": 2700 },
+                { "name": "Red Bull", "base": 2195, "total": 2700 },
+                { "name": "Té frío de la casa", "base": 2195, "total": 2700 },
+                { "name": "Natural de fruta fresca", "note": "Fruta congelada. Preguntá por la disponibilidad del día.", "base": 2195, "total": 2700 }
+              ]
+            },
+            {
+              "title": "Sodas italianas San Pellegrino",
+              "list": [
+                { "name": "Limonada cero", "base": 2195, "total": 2700 },
+                { "name": "Durazno y mandarina cero", "base": 2195, "total": 2700 },
+                { "name": "Granada y naranja cero", "base": 2195, "total": 2700 },
+                { "name": "Naranja rosa cero", "base": 2195, "total": 2700 }
+              ]
+            },
+            {
+              "title": "Sodas italianas Lurisia",
+              "items": [
+                { "name": "Gazzosa", "desc": "Soda a base de limones de la Costa de Amalfi.", "prices": [{ "base": 2195, "total": 2700 }] },
+                { "name": "Limonata", "desc": "Soda que combina 3 tipos de limón: Primofiore, limón de primavera y Verdello.", "prices": [{ "base": 2195, "total": 2700 }] },
+                { "name": "Aranciata", "desc": "Soda a base de naranjas de la región de Apulia (Puglia).", "prices": [{ "base": 2195, "total": 2700 }] },
+                { "name": "Aranciata rossa", "desc": "A base de naranja roja, elaborada con jugos de denominación protegida (Arancia Rossa di Sicilia IGP).", "prices": [{ "base": 2195, "total": 2700 }] },
+                { "name": "Chinotto", "desc": "Cítricos amargos y caramelizados, hecho a base de frutos de la variedad tradicional de Savona.", "prices": [{ "base": 2195, "total": 2700 }] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Nuestra historia",
+    "paragraphs": [
+      "400 Grados nació de la pasión y la dedicación, forjándose durante años en una pequeña cocina de leña, entre pruebas y experimentos que culminaron en un horno de ladrillo… y con él, comenzó nuestra historia.",
+      "Lo que empezó como un sueño se convirtió en realidad en 2018, cuando abrimos nuestras puertas en San Carlos, zona norte de Costa Rica. La pandemia de COVID-19 nos obligó a cerrar temporalmente, pero en 2023 volvimos a empezar, esta vez en San Joaquín de Heredia, con el mismo propósito: crear pizzas de alta calidad, hechas con pasión y ¡cargadas de amor!",
+      "El 14 de octubre de 2025, nuestro camino volvió a cambiar cuando el Mercado Gastronómico donde nos encontrábamos se incendió por completo y nuestra cocina se volvió cenizas. Con resiliencia y determinación, en 2026 comenzamos una nueva etapa: primero, llevando nuestras pizzas a tus eventos; y ahora, en nuestra nueva casa y con una nueva imagen, pero con más gratitud que nunca.",
+      "Hoy estamos en San Francisco de Heredia, llevando con nosotras todo lo vivido y la ilusión de seguir compartiendo nuestra pasión con ustedes."
+    ],
+    "highlight": "¿Sabías que 400 Grados es un emprendimiento orgullosamente creado, liderado, manejado, financiado y dirigido 100 % por mujeres?",
+    "quote": "400 fue concebido desde el corazón, con esfuerzo y apoyo incondicional familiar, guiado por la educación en los principios culinarios y experimentación creativa, con respeto a los básicos de cocina, sin ingredientes artificiales y eligiendo los de calidad, frescos y naturales. Siempre tengo la ilusión de que cada cliente salga feliz y satisfecho, sintiendo la pasión y el amor que ponemos en cada detalle, que vuelvan sintiéndose en casa, sabiendo que siempre los recibiremos con una sonrisa.",
+    "author": "Emilia Alvarado Parada",
+    "role": "Chef y fundadora de 400 Grados"
+  }
+}
